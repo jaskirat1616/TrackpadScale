@@ -1,5 +1,5 @@
-<div align="right">
-  <img src="TrackpadScale/Assets.xcassets/AppIcon.appiconset/icon_128x128.png" width="80" />
+<div align="center">
+  <img src="TrackpadScale/Assets.xcassets/AppIcon.appiconset/icon_256x256.png" width="160" />
 </div>
 
 # TrackpadScale
